@@ -48,6 +48,7 @@
 - **[Ezoic](https://www.ezoic.com/)** - An AI-driven platform for ad monetization and optimization.
 - **[AdThrive](https://www.adthrive.com/)** - A premium ad network focused on maximizing ad revenue for bloggers.
 - **[PropellerAds](https://propellerads.com/)** - An ad network with multiple ad formats, including native ads and push notifications.
+- **[AboveFold](https://getabovefold.com/)** - Marketplace where site owners sell ad slots directly at a monthly price, without an auction.
 
 ## Sponsored Content Platforms
 
