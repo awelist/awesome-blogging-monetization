@@ -40,6 +40,7 @@
 - **[CJ Affiliate (formerly Commission Junction)](https://www.cj.com/)** - A large affiliate network for bloggers.
 - **[ClickBank](https://www.clickbank.com/)** - A platform for promoting digital products as an affiliate.
 - **[Rakuten Advertising](https://rakutenadvertising.com/)** - An affiliate network for retail and e-commerce brands.
+- **[IMBA Wallet Affiliate Program](https://cpa.imbawallet.com/)** - Direct travel eSIM, virtual Visa/Mastercard card, and digital gift card affiliate program paying 40% lifetime revenue share with S2S postbacks and USDT payouts.
 
 ## Ad Networks
 
