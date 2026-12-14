@@ -48,6 +48,7 @@
 - **[Ezoic](https://www.ezoic.com/)** - An AI-driven platform for ad monetization and optimization.
 - **[AdThrive](https://www.adthrive.com/)** - A premium ad network focused on maximizing ad revenue for bloggers.
 - **[PropellerAds](https://propellerads.com/)** - An ad network with multiple ad formats, including native ads and push notifications.
+- **[Rocket Sloth](https://rocketsloth.ai/)** - Lets bloggers place display ads on their sites and check setup with an AI agent.
 
 ## Sponsored Content Platforms
 
