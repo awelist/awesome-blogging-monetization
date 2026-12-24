@@ -64,6 +64,7 @@
 - **[WooCommerce](https://woocommerce.com/)** - An e-commerce plugin for WordPress blogs.
 - **[Shopify](https://www.shopify.com/)** - A platform for creating an online store to sell products.
 - **[SendOwl](https://www.sendowl.com/)** - A platform for selling digital products directly to your audience.
+- **[Plandalf](https://plandalf.com/)** - Checkouts you add to your own blog to sell digital products, courses and subscriptions.
 
 ## Membership and Subscription Platforms
 
